@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #5a4a4f;
+    background-color: #fffafc;
+}
+
+header {
+    background: #7b2c47;
+    color: white;
+    padding: 7px;
+    top: 0;
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 1rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ad4c6e;
+}
+
+.hero {
+    background: url('salon.png') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    text-shadow: #333 2px 2px 4px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    text-shadow: #333 2px 2px 4px;
+}
+
+section {
+    padding: 2rem;
+    min-height: 300px;
+}
+
+
+.mission-vision {
+    background: #fff0f5;
+    text-align: center;
+}
+
+.mission-vision p {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.service-card {
+    border: 1px solid #f0c1d1;
+    padding: 1.5rem;
+    border-radius: 15px;
+    background-color: white;
+    text-align: center;
+}
+
+.service-card img {
+    border: 1px;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.services {
+    text-align: center;
+}
+
+.contact {
+    background: #fbe7ef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.contact h2 {
+    margin-bottom: 1.5rem;
+    width: 100%;
+    text-align: center;
+}
+
+form {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0 auto; 
+
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input, textarea {
+    padding: 0.5rem;
+    border: 1px solid #e4b5c6;
+    background-color: #fff;
+}
+
+button {
+    padding: 0.5rem;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+    background-color: #d76c9b;
+    color: white;
+}
+
+button:hover {
+    opacity: .50;
+}
+
+.logo-redes {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-redes img {
+    width: 40px;
+    height: 40px;
+}
+
+input {
+    border-radius: 7px;
+}
+
+textarea {
+    border-radius: 7px;
+}
+
+footer {
+    background: #7b2c47;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 2rem 1rem;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .logo-redes {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 1.7rem;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    form {
+        padding: 1rem;
+    }
+}
+
